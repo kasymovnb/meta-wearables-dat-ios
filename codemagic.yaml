@@ -1,40 +1,18 @@
-<<<<<<< HEAD
-
-workflows:
+ workflows:
 ios-build:
-=======
-workflows:
-meta-wearables-ios-build:
->>>>>>> 43dd131 (Fix Codemagic workflow)
 name: Meta Wearables iOS Build
 max_build_duration: 60
 instance_type: mac_mini_m2
-
 environment:
 xcode: latest
-
 scripts:
-<<<<<<< HEAD
-- name: Build CameraAccess for iOS Simulator
+- name: Build CameraAccess
 script: |
 xcodebuild build \
 -project "samples/CameraAccess/CameraAccess.xcodeproj" \
 -scheme "CameraAccess" \
 -destination "generic/platform=iOS Simulator" \
-=======
-- name: Build CameraAccess
-script: |
-xcodebuild build \
--project samples/CameraAccess/CameraAccess.xcodeproj \
--scheme CameraAccess \
--destination 'generic/platform=iOS Simulator' \
->>>>>>> 43dd131 (Fix Codemagic workflow)
 -derivedDataPath build \
 CODE_SIGNING_ALLOWED=NO
-
 artifacts:
-<<<<<<< HEAD
-- build/Build/Products/Debug-iphonesimulator/*.app
-=======
 - build/Build/Products/Debug-iphonesimulator/CameraAccess.app
->>>>>>> 43dd131 (Fix Codemagic workflow)
